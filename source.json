@@ -1,0 +1,25 @@
+{
+  "name": "myGOVSA",
+  "apps": [
+    {
+      "name": "myGOVSA",
+      "bundleIdentifier": "com.id.myGOVSA",
+      "developerName": "sideloaded",
+      "localizedDescription": "Unofficial sideloaded version of the myGOVSA app.",
+      "iconURL": "https://example.com/mygovsa-icon.png",
+      "tintColor": "#D32F2F",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "downloadURL": "https://example.com/mygovsa.ipa",
+          "size": 15000000,
+          "date": "2025-08-19",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": ["faceID"]
+    }
+  ],
+  "news": []
+}
